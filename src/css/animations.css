@@ -1,0 +1,295 @@
+/* ==========================================================================
+   ANIMASI & MOTION DESIGN — MY LITTLE GARDEN
+   ========================================================================== */
+
+/* Gerakan daun halus pada taman */
+@keyframes leafSway {
+  0%, 100% {
+    transform: rotate(-1.6deg);
+  }
+  50% {
+    transform: rotate(1.8deg);
+  }
+}
+
+/* Napas lembut bingkai gambar hero dan kilau cahaya */
+@keyframes heroSunPulse {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes heroMoteFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(0.95);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate3d(8px, -16px, 0) scale(1.18);
+    opacity: 0.92;
+  }
+}
+
+@keyframes heroPetalDrift {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  80% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(-24px, 56px, 0) rotate(54deg);
+    opacity: 0;
+  }
+}
+
+.botanical-sway {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: leafSway 7s ease-in-out infinite;
+}
+
+.botanical-sway-delayed {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: leafSway 8.5s ease-in-out 1.2s infinite;
+}
+
+.hero-sunbeam {
+  animation: heroSunPulse 6.5s ease-in-out infinite;
+}
+
+.hero-mote--1 {
+  animation: heroMoteFloat 5.2s ease-in-out infinite;
+}
+
+.hero-mote--2 {
+  animation: heroMoteFloat 6.4s ease-in-out 1.1s infinite;
+}
+
+.hero-mote--3 {
+  animation: heroMoteFloat 5.8s ease-in-out 2s infinite;
+}
+
+.hero-petal--1 {
+  animation: heroPetalDrift 7s ease-in-out infinite;
+}
+
+.hero-petal--2 {
+  animation: heroPetalDrift 8.2s ease-in-out 2.4s infinite;
+}
+
+@keyframes heroBackgroundDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-0.7deg);
+  }
+  50% {
+    transform: translate3d(5px, -7px, 0) rotate(0.8deg);
+  }
+}
+
+/* One entrance lets the kitty cross the hero and visibly greet the visitor. */
+@keyframes kittyWalk {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  16% {
+    transform: translate3d(clamp(1.5rem, 5vw, 3rem), -3px, 0);
+  }
+  33% {
+    transform: translate3d(clamp(2.5rem, 8vw, 4.5rem), 0, 0);
+  }
+  50% {
+    transform: translate3d(clamp(3.5rem, 11vw, 6rem), -3px, 0);
+  }
+  68% {
+    transform: translate3d(clamp(4.5rem, 13vw, 7rem), 0, 0);
+  }
+  84% {
+    transform: translate3d(clamp(5rem, 14vw, 7.5rem), -2px, 0);
+  }
+  100% {
+    transform: translate3d(clamp(4rem, 15vw, 8rem), 0, 0);
+  }
+}
+
+@keyframes kittyStep {
+  0%, 100% {
+    transform: translateY(0) rotate(0);
+  }
+  50% {
+    transform: translateY(-4px) rotate(12deg);
+  }
+}
+
+@keyframes kittyBounce {
+  0%, 100% {
+    transform: translateY(0) rotate(0);
+  }
+  25%, 75% {
+    transform: translateY(-4px) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(0) rotate(2deg);
+  }
+}
+
+@keyframes kittyWave {
+  0%, 45%, 100% {
+    transform: rotate(-24deg);
+  }
+  58%, 72%, 86% {
+    transform: rotate(28deg);
+  }
+  65%, 79% {
+    transform: rotate(-8deg);
+  }
+}
+
+@keyframes kittySayHello {
+  0%, 32% {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  48%, 88% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-kitty-walker.is-welcoming {
+  animation: kittyWalk 4.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-kitty-walker.is-welcoming .hero-kitty-foot--left {
+  animation: kittyStep 0.4s ease-in-out 9;
+}
+
+.hero-kitty-walker.is-welcoming .hero-kitty-foot--right {
+  animation: kittyStep 0.4s ease-in-out 0.2s 9;
+}
+
+.hero-kitty-walker.is-welcoming .hero-kitty-character {
+  animation: kittyBounce 0.6s ease-in-out 8;
+}
+
+.hero-kitty-walker.is-welcoming .hero-kitty-wave {
+  animation: kittyWave 1.8s ease-in-out 2.6s 1 both;
+}
+
+.hero-kitty-walker.is-welcoming .hero-kitty-greeting {
+  animation: kittySayHello 3.2s ease 2.5s 1 both;
+}
+
+@keyframes memoryPhotoEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96) rotate(-0.5deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0);
+  }
+}
+
+/* Equalizer musik aktif */
+@keyframes barPulse {
+  0%, 100% {
+    height: 4px;
+  }
+  50% {
+    height: 14px;
+  }
+}
+
+.music-visualizer.is-playing span:nth-child(1) {
+  animation: barPulse 0.7s ease-in-out infinite;
+}
+.music-visualizer.is-playing span:nth-child(2) {
+  animation: barPulse 0.55s ease-in-out 0.15s infinite;
+}
+.music-visualizer.is-playing span:nth-child(3) {
+  animation: barPulse 0.85s ease-in-out 0.25s infinite;
+}
+.music-visualizer.is-playing span:nth-child(4) {
+  animation: barPulse 0.65s ease-in-out 0.1s infinite;
+}
+
+/* Scroll reveal via IntersectionObserver */
+.reveal-target {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-target.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Transisi pembukaan saat countdown menyentuh nol */
+.welcome-stage.is-blooming .sunlight-wash {
+  transform: scale(1.28);
+  opacity: 1;
+}
+
+/* Hormati prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .botanical-sway,
+  .botanical-sway-delayed,
+  .hero-sunbeam,
+  .hero-mote,
+  .hero-petal,
+  .opening-background-art svg,
+  .hero-kitty-walker.is-welcoming,
+  .hero-kitty-walker.is-welcoming .hero-kitty-foot,
+  .hero-kitty-walker.is-welcoming .hero-kitty-character,
+  .hero-kitty-walker.is-welcoming .hero-kitty-wave,
+  .hero-kitty-walker.is-welcoming .hero-kitty-greeting,
+  .lightbox-figure.is-entering,
+  .music-visualizer.is-playing span {
+    animation: none !important;
+  }
+
+  .hero-kitty-walker {
+    transform: translateX(clamp(4rem, 15vw, 8rem));
+  }
+
+  .hero-kitty-greeting {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-target {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .flower-svg-wrap,
+  .flower-head,
+  .memory-figure,
+  .memory-frame img,
+  .btn-primary,
+  .btn-secondary,
+  .btn-ghost {
+    transition: none !important;
+  }
+}

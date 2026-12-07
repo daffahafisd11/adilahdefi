@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 820" fill="none">
+  <defs>
+    <radialGradient id="sunGlow" cx="72%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#FFFEFA" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#D9B4AD" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F6F2E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skyWash" x1="360" y1="0" x2="360" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFEFA"/>
+      <stop offset="55%" stop-color="#F6F2E9"/>
+      <stop offset="100%" stop-color="#EDE4D5"/>
+    </linearGradient>
+    <linearGradient id="pathWash" x1="360" y1="490" x2="360" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFEFA" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#E7DDD0" stop-opacity="0.95"/>
+    </linearGradient>
+    <clipPath id="archFrame">
+      <rect x="28" y="28" width="664" height="764" rx="332"/>
+    </clipPath>
+  </defs>
+
+  <!-- Latar bingkai lengkung botani -->
+  <rect x="28" y="28" width="664" height="764" rx="332" fill="url(#skyWash)"/>
+  <g clip-path="url(#archFrame)">
+    <rect x="28" y="28" width="664" height="764" fill="url(#sunGlow)"/>
+
+    <!-- Cahaya matahari hangat -->
+    <circle cx="515" cy="185" r="78" fill="#FFFEFA" opacity="0.88"/>
+    <circle cx="515" cy="185" r="118" fill="#D9B4AD" opacity="0.16"/>
+
+    <!-- Bukit taman lembut di latar belakang -->
+    <path d="M20 530C140 465 280 465 415 515C540 560 630 500 710 475V810H20V530Z" fill="#78866B" opacity="0.22"/>
+    <path d="M20 585C165 535 295 555 430 585C555 612 640 565 710 545V810H20V585Z" fill="#78866B" opacity="0.34"/>
+
+    <!-- Jalan setapak taman -->
+    <path d="M322 545C338 625 270 705 220 800H495C445 705 390 620 380 545H322Z" fill="url(#pathWash)"/>
+    <ellipse cx="352" cy="595" rx="34" ry="9" fill="#D9B4AD" opacity="0.35"/>
+    <ellipse cx="348" cy="645" rx="48" ry="12" fill="#8A7764" opacity="0.16"/>
+    <ellipse cx="352" cy="712" rx="64" ry="15" fill="#8A7764" opacity="0.18"/>
+
+    <!-- Gerbang lengkung tanaman merambat -->
+    <path d="M126 792V335C126 205 230 106 360 106C490 106 594 205 594 335V792" stroke="#465542" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+    <path d="M148 792V342C148 224 242 132 360 132C478 132 572 224 572 342V792" stroke="#78866B" stroke-width="2" stroke-dasharray="7 8" opacity="0.75"/>
+
+    <!-- Rangkaian daun & bunga merambat di lengkungan atas -->
+    <g fill="#78866B">
+      <ellipse cx="182" cy="215" rx="22" ry="10" transform="rotate(-38 182 215)" opacity="0.86"/>
+      <ellipse cx="222" cy="166" rx="24" ry="10" transform="rotate(-24 222 166)" opacity="0.82"/>
+      <ellipse cx="275" cy="132" rx="22" ry="9" transform="rotate(-12 275 132)" opacity="0.75"/>
+      <ellipse cx="445" cy="132" rx="22" ry="9" transform="rotate(12 445 132)" opacity="0.75"/>
+      <ellipse cx="498" cy="166" rx="24" ry="10" transform="rotate(24 498 166)" opacity="0.82"/>
+      <ellipse cx="538" cy="215" rx="22" ry="10" transform="rotate(38 538 215)" opacity="0.86"/>
+    </g>
+
+    <!-- Bunga mekar di lengkungan gerbang -->
+    <g>
+      <circle cx="204" cy="186" r="18" fill="#D9B4AD"/>
+      <circle cx="204" cy="186" r="7" fill="#B77D7C"/>
+      <circle cx="298" cy="116" r="15" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="2"/>
+      <circle cx="298" cy="116" r="5" fill="#B77D7C"/>
+      <circle cx="426" cy="118" r="17" fill="#D9B4AD"/>
+      <circle cx="426" cy="118" r="6" fill="#FFFEFA"/>
+      <circle cx="518" cy="188" r="19" fill="#B77D7C" opacity="0.86"/>
+      <circle cx="518" cy="188" r="7" fill="#FFFEFA"/>
+    </g>
+
+    <!-- Rumpun bunga utama di sisi kiri bawah -->
+    <g>
+      <path d="M168 795C168 675 182 575 206 468" stroke="#465542" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M118 795C120 705 132 622 156 540" stroke="#56644B" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M214 795C220 718 238 648 258 588" stroke="#78866B" stroke-width="2.4" stroke-linecap="round"/>
+
+      <!-- Daun-daun -->
+      <path d="M174 662C132 652 104 614 114 574C148 582 172 616 174 662Z" fill="#465542" opacity="0.85"/>
+      <path d="M188 594C230 584 256 546 248 506C214 514 190 548 188 594Z" fill="#78866B" opacity="0.88"/>
+      <path d="M138 692C102 686 80 658 88 630C114 636 134 660 138 692Z" fill="#78866B" opacity="0.8"/>
+
+      <!-- Mawar besar kiri -->
+      <g transform="translate(206, 452)">
+        <circle cx="0" cy="-16" r="24" fill="#D9B4AD"/>
+        <circle cx="-19" cy="4" r="22" fill="#B77D7C" opacity="0.9"/>
+        <circle cx="19" cy="4" r="22" fill="#B77D7C" opacity="0.9"/>
+        <circle cx="0" cy="14" r="22" fill="#D9B4AD"/>
+        <circle cx="0" cy="0" r="14" fill="#FFFEFA" stroke="#B77D7C" stroke-width="2"/>
+        <circle cx="0" cy="0" r="5" fill="#B77D7C"/>
+      </g>
+
+      <!-- Kamomil kiri -->
+      <g transform="translate(154, 532)">
+        <ellipse cx="0" cy="-18" rx="6" ry="12" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="1"/>
+        <ellipse cx="0" cy="18" rx="6" ry="12" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="1"/>
+        <ellipse cx="-18" cy="0" rx="12" ry="6" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="1"/>
+        <ellipse cx="18" cy="0" rx="12" ry="6" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="1"/>
+        <ellipse cx="-13" cy="-13" rx="6" ry="11" transform="rotate(-45 -13 -13)" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="1"/>
+        <ellipse cx="13" cy="13" rx="6" ry="11" transform="rotate(-45 13 13)" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="1"/>
+        <ellipse cx="13" cy="-13" rx="6" ry="11" transform="rotate(45 13 -13)" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="1"/>
+        <ellipse cx="-13" cy="13" rx="6" ry="11" transform="rotate(45 -13 13)" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="1"/>
+        <circle cx="0" cy="0" r="9" fill="#D9B4AD" stroke="#8A7764" stroke-width="1.4"/>
+      </g>
+
+      <!-- Lavender / bunga kecil -->
+      <g transform="translate(260, 566)" fill="#B77D7C">
+        <ellipse cx="0" cy="-16" rx="6" ry="8" opacity="0.9"/>
+        <ellipse cx="-6" cy="-4" rx="5.5" ry="7" fill="#D9B4AD"/>
+        <ellipse cx="6" cy="-4" rx="5.5" ry="7" fill="#D9B4AD"/>
+        <ellipse cx="0" cy="8" rx="6" ry="7" opacity="0.85"/>
+      </g>
+    </g>
+
+    <!-- Rumpun bunga utama di sisi kanan bawah -->
+    <g>
+      <path d="M548 795C544 662 526 548 494 428" stroke="#465542" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M598 795C594 695 578 608 552 522" stroke="#56644B" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M492 795C484 712 468 638 446 575" stroke="#78866B" stroke-width="2.4" stroke-linecap="round"/>
+
+      <path d="M532 632C574 622 602 586 592 546C558 554 534 588 532 632Z" fill="#465542" opacity="0.84"/>
+      <path d="M518 556C476 546 450 508 458 468C492 476 516 510 518 556Z" fill="#78866B" opacity="0.86"/>
+
+      <!-- Bunga kanan atas -->
+      <g transform="translate(492, 412)">
+        <circle cx="0" cy="-14" r="22" fill="#D9B4AD"/>
+        <circle cx="-17" cy="5" r="20" fill="#B77D7C" opacity="0.88"/>
+        <circle cx="17" cy="5" r="20" fill="#B77D7C" opacity="0.88"/>
+        <circle cx="0" cy="14" r="19" fill="#FFFEFA" opacity="0.9"/>
+        <circle cx="0" cy="0" r="11" fill="#D9B4AD" stroke="#8A7764" stroke-width="1.5"/>
+      </g>
+
+      <!-- Aster kanan -->
+      <g transform="translate(552, 514)">
+        <circle cx="0" cy="-15" r="9" fill="#D9B4AD"/>
+        <circle cx="14" cy="-5" r="9" fill="#D9B4AD"/>
+        <circle cx="9" cy="12" r="9" fill="#B77D7C" opacity="0.85"/>
+        <circle cx="-9" cy="12" r="9" fill="#B77D7C" opacity="0.85"/>
+        <circle cx="-14" cy="-5" r="9" fill="#D9B4AD"/>
+        <circle cx="0" cy="0" r="8" fill="#FFFEFA" stroke="#8A7764" stroke-width="1.4"/>
+      </g>
+
+      <!-- Bunga putih mungil -->
+      <g transform="translate(444, 566)">
+        <circle cx="0" cy="0" r="14" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="2"/>
+        <circle cx="0" cy="0" r="5" fill="#B77D7C"/>
+      </g>
+    </g>
+
+    <!-- Aksen kucing kecil berpita duduk tenang di pinggir jalan setapak taman -->
+    <g transform="translate(396, 650) scale(0.95)">
+      <ellipse cx="26" cy="54" rx="22" ry="7" fill="#8A7764" opacity="0.16"/>
+      <path d="M16 48C16 37 21 30 26 30C31 30 36 37 36 48C36 53 16 53 16 48Z" fill="#FFFEFA" stroke="#465542" stroke-width="1.8"/>
+      <path d="M14 20L12 8L22 14C23.6 13.5 24.8 13.3 26 13.3C27.2 13.3 28.4 13.5 30 14L40 8L38 20C40 22.5 41 25.2 41 28C41 35 34.4 39 26 39C17.6 39 11 35 11 28C11 25.2 12 22.5 14 20Z" fill="#FFFEFA" stroke="#465542" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Pita lembut -->
+      <path d="M33 12C35 9.5 39 10 40 12.5C40.5 14.2 38 16 35.5 15.5" fill="#D9B4AD" stroke="#8F5756" stroke-width="1.2"/>
+      <circle cx="35" cy="14" r="2.2" fill="#B77D7C"/>
+      <circle cx="20.5" cy="27" r="1.5" fill="#465542"/>
+      <circle cx="31.5" cy="27" r="1.5" fill="#465542"/>
+      <ellipse cx="26" cy="30.5" rx="1.8" ry="1.2" fill="#D9B4AD"/>
+    </g>
+
+    <!-- Kelopak melayang dan titik cahaya hangat -->
+    <ellipse cx="275" cy="275" rx="8" ry="4" transform="rotate(-24 275 275)" fill="#D9B4AD" opacity="0.78"/>
+    <ellipse cx="430" cy="295" rx="7" ry="3.8" transform="rotate(28 430 295)" fill="#B77D7C" opacity="0.65"/>
+    <ellipse cx="350" cy="365" rx="6.5" ry="3.5" transform="rotate(-14 350 365)" fill="#FFFEFA" opacity="0.9"/>
+    <circle cx="255" cy="210" r="4" fill="#FFFEFA" opacity="0.88"/>
+    <circle cx="468" cy="245" r="3.5" fill="#FFFEFA" opacity="0.85"/>
+    <circle cx="328" cy="195" r="3" fill="#D9B4AD" opacity="0.75"/>
+  </g>
+
+  <!-- Garis bingkai halus -->
+  <rect x="28" y="28" width="664" height="764" rx="332" stroke="#D9B4AD" stroke-width="2"/>
+  <rect x="40" y="40" width="640" height="740" rx="320" stroke="#8A7764" stroke-width="1" stroke-dasharray="4 7" opacity="0.55"/>
+</svg>

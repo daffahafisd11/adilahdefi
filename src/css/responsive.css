@@ -1,0 +1,189 @@
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (MOBILE-FIRST REFLOW)
+   Menjamin tampilan nyaman dari 320px hingga 1920px tanpa horizontal scroll
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .welcome-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .welcome-hero-visual {
+    order: -1;
+    max-width: 240px;
+    margin: 0 auto;
+  }
+
+  .opening-layout {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .opening-message {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .opening-visual {
+    order: -1;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .letter-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .letter-intro {
+    position: static;
+  }
+
+  .gallery-header-split {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: var(--space-8);
+  }
+
+  .gallery-editorial-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .garden-meadow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .section-shell {
+    padding: var(--space-12) var(--space-4);
+  }
+
+  .header-inner {
+    padding: 0.7rem var(--space-4);
+    flex-wrap: wrap;
+  }
+
+  .mobile-nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .primary-nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: var(--space-2);
+    border-top: 1px solid var(--border-soft);
+  }
+
+  .primary-nav.is-open {
+    display: flex;
+  }
+
+  .primary-nav a {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .gallery-editorial-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+
+  .preview-memory-locked {
+    grid-column: 1 / -1;
+  }
+
+  .preview-status-strip {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .music-dock {
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: calc(0.5rem + env(safe-area-inset-bottom, 0px));
+    width: auto;
+    padding: 0.55rem 0.75rem;
+  }
+
+  .music-main-row {
+    grid-template-columns: auto 1fr auto;
+    gap: 0.6rem;
+  }
+
+  .music-volume {
+    display: none;
+  }
+
+  body.state-unlocked,
+  body.state-preview {
+    padding-bottom: 5.75rem;
+  }
+
+  .lightbox-stage {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  .lightbox-figure {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+
+  .lightbox-nav-btn {
+    width: 100%;
+  }
+}
+
+/* Smartphone kecil: 320px - 430px */
+@media (max-width: 440px) {
+  .welcome-stage {
+    padding: var(--space-6) var(--space-3);
+  }
+
+  .welcome-content {
+    padding: 1.6rem 1rem;
+    border-radius: var(--radius-md);
+  }
+
+  .countdown-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .countdown-sep {
+    display: none;
+  }
+
+  .countdown-unit {
+    min-width: 0;
+    width: 100%;
+    padding: 0.85rem 0.5rem;
+  }
+
+  .garden-flowers-stage {
+    gap: var(--space-2);
+    min-height: 240px;
+  }
+
+  .flower-spot {
+    min-width: 72px;
+    padding: 0.25rem;
+  }
+
+  .flower-svg-wrap {
+    width: 66px;
+    height: 124px;
+  }
+
+  .closing-footer-bar {
+    flex-direction: column;
+    align-items: center;
+  }
+}

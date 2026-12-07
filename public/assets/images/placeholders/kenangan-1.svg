@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" fill="none">
+  <rect width="600" height="760" fill="#F6F2E9"/>
+  <rect x="24" y="24" width="552" height="712" rx="18" fill="#FFFEFA" stroke="#D9B4AD" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="300" cy="295" r="115" fill="#F6F2E9" stroke="#D9B4AD" stroke-width="1.5"/>
+  <path d="M300 375C300 315 300 265 300 220" stroke="#465542" stroke-width="3" stroke-linecap="round"/>
+  <path d="M300 330C260 326 238 296 244 268C272 270 294 294 300 330Z" fill="#78866B" opacity="0.88"/>
+  <path d="M300 308C340 304 362 274 356 246C328 248 306 272 300 308Z" fill="#78866B" opacity="0.72"/>
+  <path d="M300 185C322 185 336 205 336 226C336 246 320 260 300 260C280 260 264 246 264 226C264 205 278 185 300 185Z" fill="#D9B4AD"/>
+  <path d="M254 220C274 212 294 224 298 242C302 260 288 272 270 268C252 264 240 248 244 232C246 225 249 222 254 220Z" fill="#B77D7C" opacity="0.78"/>
+  <path d="M346 220C326 212 306 224 302 242C298 260 312 272 330 268C348 264 360 248 356 232C354 225 351 222 346 220Z" fill="#B77D7C" opacity="0.78"/>
+  <circle cx="300" cy="236" r="14" fill="#FFFEFA" stroke="#8A7764" stroke-width="2"/>
+  <text x="300" y="485" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#465542">Placeholder Foto Kenangan 1</text>
+  <text x="300" y="522" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#56644B">Ganti dengan file: public/assets/images/memories/foto-1.webp</text>
+</svg>

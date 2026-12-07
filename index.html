@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Ulang Tahun, Adilah Defi Tilam Sari | My Little Garden</title>
+  <meta
+    name="description"
+    content="Taman bunga kecil yang tenang dan penuh kenangan, disiapkan khusus untuk merayakan hari ulang tahun yang istimewa."
+  />
+  <meta name="theme-color" content="#F6F2E9" />
+
+  <!-- Open Graph untuk pratinjau WhatsApp dan media sosial -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:title" content="Selamat Ulang Tahun, Adilah Defi Tilam Sari" />
+  <meta
+    property="og:description"
+    content="Sebuah taman kecil penuh bunga, surat personal, dan kenangan hangat yang menanti waktunya untuk bermekaran."
+  />
+  <meta property="og:image" content="/favicon.svg" />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body class="state-locked">
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <!-- Lapisan kanvas partikel kelopak bunga & cahaya taman (hemat daya & non-intrusif) -->
+  <canvas id="garden-canvas" class="garden-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigasi atas: tampil saat masuk Taman Penantian atau setelah kejutan terbuka penuh -->
+  <header id="site-header" class="site-header" hidden aria-hidden="true">
+    <div class="header-inner">
+      <a href="#bagian-pembukaan" class="brand-mark">
+        <span class="brand-leaf" aria-hidden="true"></span>
+        <span>My Little Garden</span>
+      </a>
+
+      <div id="preview-status-strip" class="preview-status-strip" hidden>
+        <span id="header-countdown-chip" class="header-countdown-chip" aria-live="polite"></span>
+        <button id="back-to-countdown-btn" type="button" class="header-back-btn">
+          Hitung Mundur
+        </button>
+      </div>
+
+      <button
+        id="mobile-nav-toggle"
+        class="mobile-nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="toggle-label">Menu</span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigasi taman">
+        <a href="#bagian-pembukaan">Pembukaan</a>
+        <a href="#bagian-surat">Surat</a>
+        <a href="#bagian-kenangan">Kenangan</a>
+        <a href="#bagian-taman">Taman Bunga</a>
+        <a href="#bagian-pesan">Pesan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- BAGIAN A: HALAMAN PENYAMBUTAN & COUNTDOWN (tampil sebelum 9 Des 2026 00.00 WIB) -->
+    <section id="welcome-stage" class="welcome-stage" aria-labelledby="welcome-brand-title">
+      <div class="welcome-botanical-frame" aria-hidden="true">
+        <div class="sunlight-wash"></div>
+        <div id="welcome-garden-art" class="welcome-garden-art"></div>
+      </div>
+
+      <div class="welcome-layout">
+        <div class="welcome-content">
+          <p id="preunlock-eyebrow" class="eyebrow-text"></p>
+          <h1 id="welcome-brand-title" class="brand-hero-title">My Little Garden</h1>
+          <p id="preunlock-headline" class="welcome-subtitle"></p>
+          <p id="preunlock-description" class="welcome-description"></p>
+
+          <div
+            id="countdown-grid"
+            class="countdown-grid"
+            role="timer"
+            aria-live="polite"
+            aria-label="Hitung mundur menuju 9 Desember 2026 pukul 00.00 WIB"
+          >
+            <div class="countdown-unit">
+              <span id="cd-days" class="countdown-number">00</span>
+              <span class="countdown-label">Hari</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span id="cd-hours" class="countdown-number">00</span>
+              <span class="countdown-label">Jam</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span id="cd-minutes" class="countdown-number">00</span>
+              <span class="countdown-label">Menit</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span id="cd-seconds" class="countdown-number">00</span>
+              <span class="countdown-label">Detik</span>
+            </div>
+          </div>
+
+          <div class="welcome-actions">
+            <button id="enter-preview-btn" type="button" class="btn-secondary">
+              Kunjungi Taman Penantian
+            </button>
+          </div>
+
+          <div class="welcome-target-note">
+            <p id="target-date-label" class="target-date-pill"></p>
+            <p id="preunlock-locked-hint" class="locked-hint"></p>
+          </div>
+        </div>
+
+        <div class="welcome-hero-visual">
+          <div class="hero-image-stage hero-image-stage--welcome">
+            <img
+              id="welcome-hero-img"
+              class="hero-artwork-img"
+              src="/assets/images/decorations/hero-penantian.svg"
+              alt="Ilustrasi kuncup bunga di taman penantian"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTEN TAMAN: Tampil sebagai Taman Penantian sebelum tgl 9, dan Kejutan Penuh saat tgl 9 -->
+    <div id="surprise-experience" class="surprise-experience" hidden aria-hidden="true">
+      <!-- BAGIAN B: HERO PEMBUKAAN -->
+      <section id="bagian-pembukaan" class="section-opening" aria-labelledby="opening-main-title">
+        <div id="opening-background-art" class="opening-background-art" aria-hidden="true"></div>
+        <div class="opening-layout">
+          <div class="opening-copy">
+            <p class="eyebrow-text" id="opening-eyebrow"></p>
+            <h1 id="opening-main-title" class="opening-title"></h1>
+            <p id="opening-recipient" class="opening-recipient"></p>
+            <p id="opening-message" class="opening-message"></p>
+            <div class="opening-action">
+              <a href="#bagian-surat" id="enter-garden-btn" class="btn-primary"></a>
+            </div>
+            <div id="visit-memory" class="visit-memory" hidden>
+              <button id="visit-memory-trigger" type="button" class="visit-memory-trigger">
+                <img id="visit-memory-image" class="visit-memory-image" src="" alt="" />
+                <span class="visit-memory-copy">
+                  <span class="visit-memory-title">Kenangan untukmu</span>
+                  <span class="visit-memory-action">Buka foto pilihan</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="opening-visual">
+            <div id="hero-kitty-walker" class="hero-kitty-walker" aria-hidden="true">
+              <span class="hero-kitty-character">
+                <span class="hero-kitty-body"></span>
+                <span id="hero-kitty-face" class="hero-kitty-face"></span>
+                <span class="hero-kitty-wave"></span>
+                <span class="hero-kitty-foot hero-kitty-foot--left"></span>
+                <span class="hero-kitty-foot hero-kitty-foot--right"></span>
+              </span>
+              <span id="hero-kitty-greeting" class="hero-kitty-greeting">Hai!</span>
+            </div>
+            <div id="hero-image-stage" class="hero-image-stage">
+              <div class="hero-sunbeam" aria-hidden="true"></div>
+              <img
+                id="opening-hero-img"
+                class="hero-artwork-img"
+                src="/assets/images/decorations/hero-taman.svg"
+                alt="Ilustrasi gerbang taman bunga yang sedang bermekaran"
+              />
+              <!-- Partikel kelopak dan cahaya lembut di area gambar hero -->
+              <div id="hero-ambient-layer" class="hero-ambient-layer" aria-hidden="true">
+                <span class="hero-mote hero-mote--1"></span>
+                <span class="hero-mote hero-mote--2"></span>
+                <span class="hero-mote hero-mote--3"></span>
+                <span class="hero-petal hero-petal--1"></span>
+                <span class="hero-petal hero-petal--2"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAGIAN C: SURAT PERSONAL -->
+      <section id="bagian-surat" class="section-letter" aria-labelledby="letter-section-title">
+        <div class="section-shell letter-shell">
+          <div class="letter-intro">
+            <p class="section-kicker">Catatan Tangan</p>
+            <h2 id="letter-section-title" class="section-heading"></h2>
+            <p id="letter-section-subtitle" class="section-lead"></p>
+          </div>
+
+          <div class="envelope-stage">
+            <div id="envelope-card" class="envelope-card" data-open="false">
+              <!-- Tampilan Amplop Tertutup -->
+              <div id="envelope-closed-face" class="envelope-closed-face">
+                <div class="envelope-flap" aria-hidden="true"></div>
+                <div class="envelope-body">
+                  <div class="envelope-seal" aria-hidden="true">
+                    <div id="letter-kitty-seal" class="kitty-seal-slot"></div>
+                  </div>
+                  <p id="envelope-to-line" class="envelope-to-line"></p>
+                  <button
+                    id="open-letter-btn"
+                    type="button"
+                    class="btn-secondary"
+                    aria-expanded="false"
+                    aria-controls="letter-paper"
+                  ></button>
+                </div>
+              </div>
+
+              <!-- Kertas Surat Terbuka -->
+              <article id="letter-paper" class="letter-paper" hidden>
+                <div class="letter-paper-ornament" aria-hidden="true"></div>
+                <header class="letter-header">
+                  <p id="letter-date" class="letter-date"></p>
+                  <p id="letter-salutation" class="letter-salutation"></p>
+                </header>
+
+                <div id="letter-body" class="letter-body"></div>
+
+                <footer class="letter-footer">
+                  <div class="letter-signoff-group">
+                    <p id="letter-closing-salutation" class="letter-closing-salutation"></p>
+                    <p id="letter-sender" class="letter-sender"></p>
+                  </div>
+                  <button
+                    id="close-letter-btn"
+                    type="button"
+                    class="btn-ghost"
+                  ></button>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAGIAN D: GALERI KENANGAN -->
+      <section id="bagian-kenangan" class="section-gallery" aria-labelledby="gallery-section-title">
+        <div class="section-shell">
+          <div class="gallery-header-split">
+            <div>
+              <p class="section-kicker">Album Taman</p>
+              <h2 id="gallery-section-title" class="section-heading"></h2>
+            </div>
+            <p id="gallery-section-subtitle" class="section-lead gallery-lead"></p>
+          </div>
+
+          <div id="gallery-editorial-grid" class="gallery-editorial-grid"></div>
+        </div>
+      </section>
+
+      <!-- BAGIAN E: TAMAN BUNGA INTERAKTIF -->
+      <section id="bagian-taman" class="section-garden" aria-labelledby="garden-section-title">
+        <div class="section-shell garden-shell">
+          <div class="garden-header-row">
+            <div class="garden-header-text">
+              <p class="section-kicker">Sudut Taman</p>
+              <h2 id="garden-section-title" class="section-heading"></h2>
+              <p id="garden-section-subtitle" class="section-lead"></p>
+            </div>
+            <div class="garden-controls">
+              <button id="bloom-all-btn" type="button" class="btn-secondary">
+                Mekarkan Semua Bunga
+              </button>
+              <button
+                id="petal-breeze-btn"
+                type="button"
+                class="btn-ghost"
+                aria-pressed="true"
+              >
+                Kelopak Jatuh: Aktif
+              </button>
+            </div>
+          </div>
+
+          <div class="garden-meadow" id="garden-meadow">
+            <div id="garden-flowers-stage" class="garden-flowers-stage" role="group" aria-label="Bunga interaktif di taman"></div>
+
+            <aside class="garden-whisper-card" aria-live="polite">
+              <p class="whisper-label">Catatan dari Bunga</p>
+              <h3 id="whisper-flower-name" class="whisper-flower-name">Pilih salah satu bunga</h3>
+              <p id="whisper-flower-meaning" class="whisper-flower-meaning"></p>
+              <p id="whisper-flower-text" class="whisper-flower-text">
+                Sentuh kelopak bunga mana saja di taman untuk melihatnya mekar perlahan dan membaca pesan kecil di baliknya.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAGIAN G: PESAN KHUSUS -->
+      <section id="bagian-pesan" class="section-special" aria-labelledby="special-section-title">
+        <div class="section-shell special-shell">
+          <div class="special-botanical-divider" aria-hidden="true"></div>
+          <p id="special-eyebrow" class="section-kicker"></p>
+          <h2 id="special-section-title" class="visually-hidden">Pesan Khusus</h2>
+          <blockquote id="special-quote" class="special-quote"></blockquote>
+          <p id="special-subnote" class="special-subnote"></p>
+        </div>
+      </section>
+
+      <!-- BAGIAN H: PENUTUP -->
+      <footer id="bagian-penutup" class="section-closing">
+        <div class="section-shell closing-shell">
+          <div id="closing-garden-illustration" class="closing-illustration" aria-hidden="true"></div>
+          <p id="closing-message" class="closing-message"></p>
+          <p id="closing-signature" class="closing-signature"></p>
+
+          <div class="closing-footer-bar">
+            <div class="closing-identity">
+              <span id="closing-kitty-charm" class="closing-kitty-charm" aria-hidden="true"></span>
+              <span class="closing-brand">My Little Garden</span>
+            </div>
+            <a href="#bagian-pembukaan" class="btn-ghost back-to-top-link">Kembali ke Atas</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- BAGIAN F: PEMUTAR MUSIK PERSISTEN (tampil setelah kejutan terbuka atau mode penantian terkunci) -->
+  <aside
+    id="music-dock"
+    class="music-dock"
+    aria-label="Pemutar musik taman"
+    hidden
+    aria-hidden="true"
+  >
+    <div class="music-dock-inner">
+      <div class="music-main-row">
+        <button
+          id="music-play-btn"
+          type="button"
+          class="music-play-btn"
+          aria-label="Putar musik"
+          aria-pressed="false"
+        >
+          <span id="music-play-icon" class="music-icon" aria-hidden="true"></span>
+        </button>
+
+        <div class="music-track-info">
+          <div class="music-title-row">
+            <span id="music-title" class="music-title">Lagu Spesial</span>
+            <span class="music-visualizer" id="music-visualizer" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </span>
+          </div>
+          <span id="music-artist" class="music-artist"></span>
+
+          <div class="music-progress-row">
+            <span id="music-current-time" class="music-time">0:00</span>
+            <input
+              id="music-seek"
+              class="music-seek"
+              type="range"
+              min="0"
+              max="100"
+              value="0"
+              step="0.1"
+              aria-label="Posisi pemutaran lagu"
+            />
+            <span id="music-duration" class="music-time">0:00</span>
+          </div>
+        </div>
+
+        <div class="music-volume-group">
+          <button
+            id="music-mute-btn"
+            type="button"
+            class="music-mute-btn"
+            aria-label="Bisukan atau bunyikan audio"
+            aria-pressed="false"
+          ></button>
+          <input
+            id="music-volume"
+            class="music-volume"
+            type="range"
+            min="0"
+            max="1"
+            step="0.05"
+            value="0.7"
+            aria-label="Volume musik"
+          />
+        </div>
+      </div>
+
+      <div id="music-status-banner" class="music-status-banner" hidden>
+        <p id="music-status-text" class="music-status-text"></p>
+        <button id="music-dismiss-btn" type="button" class="music-fallback-btn">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- LIGHTBOX GALERI KENANGAN -->
+  <div
+    id="gallery-lightbox"
+    class="lightbox-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Tampilan foto album"
+    hidden
+  >
+    <div class="lightbox-dialog">
+      <div class="lightbox-topbar">
+        <span id="lightbox-counter" class="lightbox-counter">1 / 15</span>
+        <button
+          id="lightbox-close-btn"
+          type="button"
+          class="lightbox-close-btn"
+          aria-label="Tutup tampilan foto"
+        >
+          Tutup
+        </button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button
+          id="lightbox-prev-btn"
+          type="button"
+          class="lightbox-nav-btn"
+          aria-label="Foto sebelumnya"
+        >
+          Sebelumnya
+        </button>
+
+        <figure class="lightbox-figure">
+          <img id="lightbox-image" class="lightbox-image" src="" alt="" />
+        </figure>
+
+        <button
+          id="lightbox-next-btn"
+          type="button"
+          class="lightbox-nav-btn"
+          aria-label="Foto berikutnya"
+        >
+          Berikutnya
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

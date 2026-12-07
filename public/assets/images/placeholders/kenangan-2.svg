@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#F6F2E9"/>
+  <rect x="24" y="24" width="752" height="512" rx="18" fill="#FFFEFA" stroke="#78866B" stroke-width="2" stroke-dasharray="8 6"/>
+  <path d="M160 330C240 260 350 260 440 310C530 360 610 310 650 265" stroke="#78866B" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="290" cy="220" r="46" fill="#D9B4AD" opacity="0.65"/>
+  <circle cx="360" cy="195" r="32" fill="#B77D7C" opacity="0.55"/>
+  <circle cx="465" cy="235" r="54" fill="#78866B" opacity="0.22"/>
+  <path d="M358 310C358 250 358 215 358 195" stroke="#465542" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="358" cy="195" r="10" fill="#FFFEFA" stroke="#465542" stroke-width="2"/>
+  <text x="400" y="405" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#465542">Placeholder Foto Kenangan 2</text>
+  <text x="400" y="440" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#56644B">Ganti dengan file: public/assets/images/memories/foto-2.webp</text>
+</svg>

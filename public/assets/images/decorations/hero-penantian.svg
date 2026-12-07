@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 820" fill="none">
+  <defs>
+    <linearGradient id="dawnSky" x1="360" y1="0" x2="360" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFEFA"/>
+      <stop offset="100%" stop-color="#EDE7DA"/>
+    </linearGradient>
+    <clipPath id="dawnArch">
+      <rect x="28" y="28" width="664" height="764" rx="332"/>
+    </clipPath>
+  </defs>
+
+  <rect x="28" y="28" width="664" height="764" rx="332" fill="url(#dawnSky)"/>
+  <g clip-path="url(#dawnArch)">
+    <!-- Kabut pagi lembut -->
+    <circle cx="360" cy="250" r="145" fill="#FFFEFA" opacity="0.8"/>
+
+    <!-- Bukit sunyi sebelum mekar -->
+    <path d="M20 555C170 510 310 515 445 555C560 590 640 545 710 525V810H20V555Z" fill="#78866B" opacity="0.18"/>
+    <path d="M20 620C185 575 330 595 470 620C585 640 650 605 710 590V810H20V620Z" fill="#78866B" opacity="0.28"/>
+
+    <!-- Gerbang lengkung sederhana -->
+    <path d="M138 792V340C138 214 236 116 360 116C484 116 582 214 582 340V792" stroke="#78866B" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Kuncup bunga yang masih tertutup menunggu tanggal 9 -->
+    <g>
+      <path d="M205 795C206 675 218 588 238 505" stroke="#465542" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M214 652C182 644 162 616 170 586C198 594 214 620 214 652Z" fill="#78866B" opacity="0.72"/>
+      <!-- Kuncup mawar tertutup -->
+      <path d="M238 476C250 486 254 504 244 514C238 520 230 518 226 510C222 498 228 484 238 476Z" fill="#D9B4AD" stroke="#8A7764" stroke-width="1.5"/>
+
+      <path d="M510 795C506 672 492 582 470 492" stroke="#465542" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M498 638C532 630 552 602 544 572C516 580 500 606 498 638Z" fill="#78866B" opacity="0.72"/>
+      <!-- Kuncup kanan tertutup -->
+      <path d="M470 464C482 474 486 492 476 502C470 508 462 506 458 498C454 486 460 472 470 464Z" fill="#D9B4AD" stroke="#8A7764" stroke-width="1.5"/>
+
+      <path d="M360 795V555" stroke="#56644B" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M360 532C370 542 372 556 364 564C358 568 352 566 349 559C346 549 351 539 360 532Z" fill="#B77D7C" opacity="0.7"/>
+    </g>
+  </g>
+
+  <rect x="28" y="28" width="664" height="764" rx="332" stroke="#8A7764" stroke-width="1.6" opacity="0.65"/>
+</svg>
