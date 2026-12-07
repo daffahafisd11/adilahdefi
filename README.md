@@ -1,99 +1,246 @@
-# My Little Garden
+# 🌷 My Little Garden
 
-Website kejutan ulang tahun bertema taman bunga yang hangat, lembut, dan personal dalam Bahasa Indonesia.
+<p align="center">
+  <strong>A Little Garden, A Special Birthday, A Beautiful Memory.</strong>
+  <br />
+  Website kejutan ulang tahun yang hangat, romantis, dan personal.
+</p>
 
-## 1. Deskripsi Website
-
-**My Little Garden** adalah website statis romantis yang dirancang sebagai perjalanan kecil di dalam taman bunga. Sebelum tanggal ulang tahun (**9 Desember 2026 pukul 00.00 WIB**), pengunjung melihat halaman penyambutan dan hitung mundur yang tenang, serta tetap dapat masuk ke mode **Taman Penantian** yang lebih sederhana. Foto di Photobooth Kita tetap bisa dilihat, sementara surat utama, bunga interaktif penuh, dan lagu kejutan masih tersegel. Tepat saat waktu menyentuh nol, taman perlahan bermekaran dan membuka seluruh isi kejutan secara otomatis tanpa perlu memuat ulang halaman.
-
-## 2. Teknologi yang Digunakan
-
-- HTML5 semantik
-- CSS3 modular (variabel warna, animasi halus, dan layout responsif mobile-first)
-- JavaScript Vanilla (ES Modules)
-- GSAP untuk transisi pembukaan dan animasi amplop surat
-- HTML5 Canvas API untuk partikel kelopak bunga yang hemat daya
-- Font lokal (`@fontsource/cormorant-garamond`, `@fontsource/plus-jakarta-sans`, `@fontsource/dancing-script`)
-- Vite sebagai development server dan build tool statis (siap deploy ke Vercel)
-
-## 3. Cara Menjalankan Website Secara Lokal
-
-Pastikan Node.js sudah terpasang, lalu jalankan perintah berikut di folder proyek:
-
-```bash
-npm install
-npm run dev
-```
-
-Setelah server berjalan, buka alamat lokal yang ditampilkan Vite di peramban (umumnya `http://127.0.0.1:5173`).
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP" />
+</p>
 
 ---
 
-## Panduan Mengganti Konten Personal
+## 🌸 Tentang Proyek
 
-Seluruh teks personal, daftar foto, dan pengaturan lagu terpusat di satu file:
+**My Little Garden** adalah website kejutan ulang tahun statis bertema taman bunga yang dibuat sebagai bentuk perhatian dan ungkapan kasih sayang kepada seseorang yang spesial.
 
-`src/data/content.js`
+Website ini menghadirkan pengalaman romantis melalui perjalanan kecil di dalam taman bunga, mulai dari halaman penyambutan, hitung mundur, photobooth kenangan, surat personal, hingga bunga-bunga interaktif.
 
-### 4. Cara Mengganti Nama Penerima
+Website dirancang dengan konsep *birthday countdown experience*, sehingga seluruh kejutan akan terbuka secara otomatis ketika waktu yang telah ditentukan tiba.
 
-Buka `src/data/content.js`, lalu ubah nilai `recipientName`:
+### ✨ Konsep Utama
 
-```js
+- 🌷 **Birthday Countdown** — Hitung mundur menuju hari ulang tahun.
+- 🌱 **Waiting Garden** — Taman penantian yang dapat dikunjungi sebelum hari spesial.
+- 📸 **Photobooth Kita** — Galeri berisi hingga 25 foto kenangan.
+- 💌 **Personal Letter** — Surat khusus yang masih tersegel sebelum hari ulang tahun.
+- 🌺 **Interactive Flowers** — Bunga interaktif dengan animasi yang lembut.
+- 🎵 **Birthday Music** — Pemutar musik untuk menemani suasana taman.
+- 💖 **Automatic Unlock** — Seluruh kejutan terbuka otomatis tanpa perlu memuat ulang halaman.
+
+## 📅 Waktu Pembukaan Kejutan
+
+| Informasi | Detail |
+|---|---|
+| Penerima | Adilah Defi Tilam Sari |
+| Tanggal | 9 Desember 2026 |
+| Waktu | 00.00 WIB |
+| Konsep | Romantic Flower Garden |
+| Bahasa | Bahasa Indonesia |
+| Platform | Website Statis |
+
+### 🔐 Sistem Hitung Mundur
+
+Sebelum 9 Desember 2026 pukul 00.00 WIB:
+
+- Pengunjung akan melihat halaman penyambutan dan hitung mundur.
+- Taman Penantian tetap dapat diakses.
+- Photobooth Kita tetap bisa dilihat.
+- Surat utama, bunga interaktif penuh, dan lagu kejutan masih tersegel.
+
+Ketika waktu mencapai nol:
+
+- Taman mulai bermekaran.
+- Animasi pembukaan kejutan berjalan secara bertahap.
+- Surat utama terbuka.
+- Bunga interaktif dan musik kejutan tersedia.
+- Seluruh konten kejutan dapat dinikmati tanpa perlu melakukan refresh halaman.
+
+---
+
+## 🛠️ Teknologi yang Digunakan
+
+| Teknologi | Kegunaan |
+|---|---|
+| HTML5 | Struktur dan elemen semantik website |
+| CSS3 | Styling, animasi, dan responsive layout |
+| JavaScript Vanilla | Logika dan interaksi website |
+| JavaScript ES Modules | Modularisasi kode |
+| GSAP | Transisi pembukaan dan animasi amplop |
+| HTML5 Canvas API | Partikel kelopak bunga yang hemat daya |
+| Vite | Development server dan production build |
+| Fontsource | Pengelolaan font lokal |
+
+### Typography
+
+Website menggunakan tiga jenis font untuk menciptakan kesan romantis dan elegan:
+
+- **Cormorant Garamond** — Tipografi elegan untuk judul.
+- **Plus Jakarta Sans** — Tipografi modern untuk teks utama.
+- **Dancing Script** — Sentuhan tulisan tangan untuk elemen dekoratif.
+
+---
+
+## 🚀 Instalasi dan Menjalankan Proyek
+
+### Persyaratan
+
+Pastikan perangkat sudah memiliki:
+
+- Node.js
+- npm
+- Git (opsional)
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/username/my-little-garden.git
+```
+
+Masuk ke folder proyek:
+
+```bash
+cd my-little-garden
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Jalankan Development Server
+
+```bash
+npm run dev
+```
+
+Buka alamat lokal yang ditampilkan oleh Vite, biasanya:
+
+```text
+http://127.0.0.1:5173
+```
+
+### 4. Build Production
+
+```bash
+npm run build
+```
+
+Hasil build akan tersimpan di folder `dist/`.
+
+Untuk melihat hasil build secara lokal:
+
+```bash
+npm run preview
+```
+
+---
+
+## ⚙️ Konfigurasi Konten Personal
+
+Seluruh pengaturan teks personal, daftar foto, dan musik dipusatkan dalam satu file:
+
+```text
+src/data/content.js
+```
+
+Dengan demikian, konten website dapat diubah tanpa harus mengedit banyak file.
+
+### 1. Mengganti Nama Penerima
+
+Ubah properti `recipientName`:
+
+```javascript
 recipientName: "Adilah Defi Tilam Sari",
 ```
 
-### 5. Cara Mengganti Nama Pengirim
+### 2. Mengganti Nama Pengirim
 
-Di file yang sama (`src/data/content.js`), ubah nilai `senderName`:
+Ubah properti `senderName`:
 
-```js
+```javascript
 senderName: "Nama Kamu",
 ```
 
-### 6. Cara Mengganti Surat
+### 3. Mengganti Surat
 
-Ubah daftar paragraf di dalam `letterParagraphs` pada `src/data/content.js`. Setiap elemen string mewakili satu paragraf pada kertas surat:
+Edit array `letterParagraphs`:
 
-```js
+```javascript
 letterParagraphs: [
   "Paragraf pertama suratmu...",
-  "Paragraf kedua suratmu..."
+  "Paragraf kedua suratmu...",
+  "Paragraf ketiga suratmu..."
 ],
 ```
 
-Kamu juga dapat mengubah judul bagian, tanggal surat, atau kalimat penutup di properti `letterMeta`.
+Setiap elemen string akan ditampilkan sebagai satu paragraf pada surat.
 
-### 7. Cara Mengganti Ucapan
+Kamu juga dapat mengubah judul bagian, tanggal surat, dan kalimat penutup melalui properti `letterMeta`.
 
-Pada `src/data/content.js`, sesuaikan:
-- `mainTitle`: ucapan utama (misalnya `"Selamat Ulang Tahun"`).
-- `welcomeMessage`: kalimat pembuka singkat.
-- `birthdayMessage`: pesan utama di halaman pembukaan.
-- `specialMessage` dan `specialSubnote`: pesan inti emosional.
-- `closingMessage`: pesan penutup di bagian akhir taman.
+### 4. Mengganti Ucapan Ulang Tahun
 
-### 8. Cara Mengganti Foto
+Sesuaikan beberapa properti berikut:
 
-1. Siapkan 25 foto dan optimalkan ukurannya. Format `.jpg`, `.jpeg`, `.png`, dan `.webp` didukung.
-2. Letakkan foto ke dalam folder:
-   `public/assets/images/memories/`
-3. Beri nama file `foto-1` sampai `foto-25`, lalu tambahkan ekstensi sesuai format, misalnya `foto-1.jpg`, `foto-2.png`, dan `foto-3.jpg`.
-4. Photobooth menampilkan 25 foto dan setiap foto bisa dibuka dalam tampilan besar. Slot yang belum memiliki file akan menampilkan ilustrasi placeholder.
-5. Halaman pembukaan juga menampilkan satu foto pilihan secara acak. Pilihan ini tidak menyimpan data pengunjung.
+| Properti | Fungsi |
+|---|---|
+| `mainTitle` | Judul utama |
+| `welcomeMessage` | Pesan penyambutan |
+| `birthdayMessage` | Ucapan ulang tahun |
+| `specialMessage` | Pesan spesial |
+| `specialSubnote` | Pesan tambahan |
+| `closingMessage` | Pesan penutup |
 
-### 9. Photobooth
+### 5. Mengganti Foto Kenangan
 
-Foto ditampilkan tanpa caption atau deskripsi. Teks alternatif singkat tetap tersedia agar foto bisa dikenali oleh teknologi bantu.
+Photobooth mendukung hingga **25 foto**.
 
-### 10. Cara Mengganti Musik
+Langkah-langkah:
 
-1. Siapkan file audio berformat `.mp3` yang bebas digunakan secara pribadi.
-2. Simpan file tersebut di:
-   `public/assets/music/lagu-ulang-tahun.mp3`
-3. Buka `src/data/content.js` dan ubah `title` serta `artist` pada bagian `music`:
+1. Siapkan maksimal 25 foto.
+2. Gunakan format JPG, JPEG, PNG, atau WEBP.
+3. Optimalkan ukuran gambar agar website tetap ringan.
+4. Masukkan foto ke folder:
 
-```js
+```text
+public/assets/images/memories/
+```
+
+5. Beri nama file sesuai nomor slot:
+
+```text
+foto-1.jpg
+foto-2.png
+foto-3.jpg
+...
+foto-25.webp
+```
+
+**Catatan:**
+- Foto ditampilkan tanpa caption atau deskripsi.
+- Setiap foto dapat dibuka dalam tampilan lebih besar.
+- Slot foto yang belum diisi akan menampilkan ilustrasi placeholder.
+- Satu foto pilihan juga akan ditampilkan secara acak pada halaman pembukaan.
+- Pemilihan foto acak tidak menyimpan data pengunjung.
+
+### 6. Mengganti Musik
+
+Simpan file musik berformat MP3 di:
+
+```text
+public/assets/music/lagu-ulang-tahun.mp3
+```
+
+Kemudian ubah konfigurasi `music` di `src/data/content.js`:
+
+```javascript
 music: {
   title: "Judul Lagu Pilihan",
   artist: "Nama Penyanyi",
@@ -101,58 +248,129 @@ music: {
 }
 ```
 
-Catatan: Pemutar musik tidak akan memutar lagu secara otomatis saat halaman dibuka. Lagu hanya berputar ketika pengunjung menekan tombol putar. Jika file `.mp3` belum ditambahkan, pemutar musik akan menampilkan pemberitahuan dan menyediakan melodi kotak musik bawaan agar tetap bisa dicoba.
+**Catatan musik:**
+
+- Musik tidak diputar otomatis ketika halaman dibuka.
+- Pengunjung harus menekan tombol putar.
+- Jika file MP3 belum tersedia, pemutar musik akan menampilkan pemberitahuan dan menyediakan melodi kotak musik bawaan agar tetap bisa dicoba.
 
 ---
 
-## Pengujian dan Deployment
+## 🧪 Mode Pengujian
 
-### 11. Cara Menguji Halaman Kejutan Sebelum 9 Desember 2026
+Kamu dapat membuka seluruh fitur kejutan sebelum tanggal ulang tahun menggunakan konfigurasi pengujian.
 
-Buka `src/data/content.js` dan ubah `TEST_UNLOCK` menjadi `true`:
+Buka:
 
-```js
+```text
+src/data/content.js
+```
+
+Ubah `TEST_UNLOCK` menjadi `true`:
+
+```javascript
 export const testConfig = {
   TEST_UNLOCK: true
 };
 ```
 
-Simpan file tersebut, lalu periksa tampilan seluruh bagian kejutan di browser lokal.
+Simpan perubahan dan buka kembali website melalui development server.
 
-### 12. Pastikan `TEST_UNLOCK` Nonaktif untuk Pengunjung
+### ⚠️ Penting Sebelum Deployment
 
-> **PERINGATAN PENTING SEBELUM DEPLOYMENT:**
-> Nilai normal `TEST_UNLOCK` adalah `false`. Pastikan nilainya tetap `false` sebelum build atau deploy agar pengunjung melihat hitung mundur dan kejutan hanya terbuka pada tanggalnya:
->
-> ```js
-> export const testConfig = {
->   TEST_UNLOCK: false
-> };
-> ```
->
-> Jika nilainya tetap `true`, halaman kejutan akan langsung terbuka bagi siapa saja sebelum 9 Desember 2026 pukul 00.00 WIB.
+Sebelum website dipublikasikan, pastikan `TEST_UNLOCK` dikembalikan menjadi `false`.
 
-### 13. Cara Melakukan Build Produksi
-
-Jalankan perintah berikut untuk memastikan tidak ada error kompilasi:
-
-```bash
-npm run build
+```javascript
+export const testConfig = {
+  TEST_UNLOCK: false
+};
 ```
 
-Hasil build statis siap pakai akan tersimpan di folder `dist/`. Kamu dapat meninjau hasil build dengan:
+| Nilai | Perilaku |
+|---|---|
+| `true` | Seluruh kejutan langsung terbuka untuk pengujian |
+| `false` | Mengikuti jadwal hitung mundur ulang tahun |
 
-```bash
-npm run preview
+> **Perhatian:** Jangan melakukan deployment dengan `TEST_UNLOCK: true`, karena seluruh kejutan akan langsung terbuka bagi pengunjung sebelum tanggal yang ditentukan.
+
+---
+
+## ☁️ Deployment ke Vercel
+
+Website ini menggunakan Vite dan dapat di-deploy sebagai website statis tanpa backend maupun database.
+
+### Langkah Deployment
+
+1. Pastikan seluruh konfigurasi dan konten sudah benar.
+2. Pastikan `TEST_UNLOCK` bernilai `false`.
+3. Push repository ke GitHub, GitLab, atau Bitbucket.
+4. Buka [Vercel](https://vercel.com/).
+5. Pilih **Add New Project**.
+6. Impor repository proyek My Little Garden.
+7. Gunakan konfigurasi berikut:
+
+| Pengaturan | Nilai |
+|---|---|
+| Framework Preset | Vite |
+| Build Command | `npm run build` |
+| Output Directory | `dist` |
+| Install Command | `npm install` |
+
+8. Klik **Deploy**.
+
+Setelah proses deployment selesai, website akan tersedia melalui URL yang diberikan oleh Vercel.
+
+---
+
+## 📁 Struktur Folder
+
+Gambaran direktori utama proyek:
+
+```text
+my-little-garden/
+│
+├── public/
+│   └── assets/
+│       ├── images/
+│       │   └── memories/
+│       │       ├── foto-1.jpg
+│       │       ├── foto-2.jpg
+│       │       └── ...
+│       │
+│       └── music/
+│           └── lagu-ulang-tahun.mp3
+│
+├── src/
+│   ├── data/
+│   │   └── content.js
+│   │
+│   └── ...
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
 ```
 
-### 14. Cara Deploy ke Vercel
+*Catatan: Struktur di atas merupakan gambaran direktori utama, bukan daftar seluruh file proyek.*
 
-1. Pastikan `TEST_UNLOCK` bernilai `false` di `src/data/content.js`.
-2. Unggah repositori proyek ini ke GitHub, GitLab, atau Bitbucket (atau gunakan Vercel CLI).
-3. Di dashboard Vercel, pilih **Add New Project** dan impor repositori proyek ini.
-4. Vercel akan otomatis mendeteksi proyek **Vite**:
-   - **Framework Preset**: `Vite`
-   - **Build Command**: `npm run build`
-   - **Output Directory**: `dist`
-5. Klik **Deploy**. Website statis akan langsung aktif tanpa memerlukan backend atau database.
+---
+
+## 💗 Filosofi Proyek
+
+> "Some flowers take time to bloom, and some feelings are worth waiting for."
+
+My Little Garden dibuat bukan sekadar sebagai website, melainkan sebagai sebuah hadiah digital yang menyimpan kenangan, perhatian, dan perasaan.
+
+Setiap bunga, foto, surat, dan animasi memiliki cerita tersendiri.
+
+Karena terkadang, hadiah paling sederhana adalah sesuatu yang dibuat dengan sepenuh hati.
+
+---
+
+<p align="center">
+  Made with 💗 and a little bit of magic.
+  <br />
+  <strong>My Little Garden © 2026</strong>
+</p>
