@@ -93,10 +93,6 @@
     gap: var(--space-3);
   }
 
-  .preview-memory-locked {
-    grid-column: 1 / -1;
-  }
-
   .preview-status-strip {
     order: 3;
     width: 100%;

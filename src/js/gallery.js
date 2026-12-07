@@ -1,8 +1,25 @@
 import { birthdayConfig } from '../data/content.js';
 
+const photoExtensions = ['jpg', 'jpeg', 'png', 'webp'];
+
+const loadMemoryImage = (imageEl, item) => {
+  let extensionIndex = 0;
+  imageEl.onerror = () => {
+    extensionIndex += 1;
+    if (extensionIndex < photoExtensions.length) {
+      imageEl.src = `${item.image}.${photoExtensions[extensionIndex]}`;
+      return;
+    }
+
+    imageEl.onerror = null;
+    if (item.placeholder) imageEl.src = item.placeholder;
+  };
+  imageEl.src = `${item.image}.${photoExtensions[extensionIndex]}`;
+};
+
 /**
- * Mengelola Galeri Kenangan editorial dan Lightbox yang aksesibel.
- * Pada mode pratinjau sebelum tanggal 9 Desember, hanya menampilkan pratinjau terkunci.
+ * Mengelola Photobooth Kita dan Lightbox yang aksesibel.
+ * Foto tetap dapat dilihat pada mode pratinjau sebelum tanggal 9 Desember.
  */
 export function initGallery({ previewOnly = false } = {}) {
   const titleEl = document.getElementById('gallery-section-title');
@@ -23,65 +40,33 @@ export function initGallery({ previewOnly = false } = {}) {
   if (!gridEl) return;
   gridEl.innerHTML = '';
 
-  if (previewOnly) {
-    if (visitMemoryEl) visitMemoryEl.hidden = true;
-    if (titleEl) titleEl.textContent = birthdayConfig.previewMode.galleryTeaserTitle;
-    if (subtitleEl) subtitleEl.textContent = birthdayConfig.previewMode.galleryTeaserSubtitle;
-
-    const previewCards = [
-      {
-        label: 'Kenangan Tersimpan 1',
-        note: 'Foto dan cerita momen ini baru akan muncul pada 9 Desember 2026.'
-      },
-      {
-        label: 'Kenangan Tersimpan 2',
-        note: 'Masih dirapikan di dalam album taman sampai waktunya tiba.'
-      }
-    ];
-
-    previewCards.forEach((card) => {
-      const box = document.createElement('div');
-      box.className = 'preview-memory-locked reveal-target';
-      box.innerHTML = `
-        <span class="memory-date-note">${card.label}</span>
-        <p class="memory-caption">${card.note}</p>
-      `;
-      gridEl.appendChild(box);
-    });
-    return;
-  }
-
   if (titleEl) titleEl.textContent = birthdayConfig.galleryMeta.sectionTitle;
-  if (subtitleEl) subtitleEl.textContent = birthdayConfig.galleryMeta.sectionSubtitle;
+  if (previewOnly) {
+    if (subtitleEl) {
+      subtitleEl.textContent =
+        '25 foto kita bisa dilihat sekarang. Pilih foto untuk melihatnya lebih besar.';
+    }
+  } else if (subtitleEl) {
+    subtitleEl.textContent = birthdayConfig.galleryMeta.sectionSubtitle;
+  }
 
   const memories = birthdayConfig.memories || [];
   if (memories.length === 0) {
     if (visitMemoryEl) visitMemoryEl.hidden = true;
     gridEl.innerHTML =
-      '<p class="section-lead">Belum ada foto kenangan yang ditambahkan di src/data/content.js.</p>';
+      '<p class="section-lead">Belum ada foto photobooth yang ditambahkan di src/data/content.js.</p>';
     return;
   }
 
   let currentIndex = 0;
   let lastTriggerEl = null;
 
-  const resolvedSources = memories.map((item) => item.image);
-
   const renderLightboxSlide = (index) => {
     currentIndex = (index + memories.length) % memories.length;
-    const slideIndex = currentIndex;
-    const item = memories[slideIndex];
+    const item = memories[currentIndex];
     if (lightboxImg) {
-      lightboxImg.src = resolvedSources[currentIndex];
       lightboxImg.alt = item.alt;
-      delete lightboxImg.dataset.fallbackApplied;
-      lightboxImg.onerror = () => {
-        if (item.placeholder && lightboxImg.dataset.fallbackApplied !== 'true') {
-          lightboxImg.dataset.fallbackApplied = 'true';
-          lightboxImg.src = item.placeholder;
-          resolvedSources[slideIndex] = item.placeholder;
-        }
-      };
+      loadMemoryImage(lightboxImg, item);
     }
     if (lightboxCounter) {
       lightboxCounter.textContent = `${currentIndex + 1} / ${memories.length}`;
@@ -117,17 +102,10 @@ export function initGallery({ previewOnly = false } = {}) {
     visitMemoryEl.hidden = false;
     visitMemoryTrigger.setAttribute(
       'aria-label',
-      `Buka foto kenangan pilihan ke-${visitMemoryIndex + 1}`
+      `Buka foto photobooth pilihan ke-${visitMemoryIndex + 1}`
     );
-    delete visitMemoryImg.dataset.fallbackApplied;
-    visitMemoryImg.onerror = () => {
-      if (visitMemory.placeholder && visitMemoryImg.dataset.fallbackApplied !== 'true') {
-        visitMemoryImg.dataset.fallbackApplied = 'true';
-        visitMemoryImg.src = visitMemory.placeholder;
-        resolvedSources[visitMemoryIndex] = visitMemory.placeholder;
-      }
-    };
-    visitMemoryImg.src = visitMemory.image;
+    visitMemoryImg.alt = visitMemory.alt;
+    loadMemoryImage(visitMemoryImg, visitMemory);
     visitMemoryTrigger.onclick = () => openLightbox(visitMemoryIndex, visitMemoryTrigger);
   }
 
@@ -139,24 +117,16 @@ export function initGallery({ previewOnly = false } = {}) {
     const trigger = document.createElement('button');
     trigger.type = 'button';
     trigger.className = 'memory-trigger';
-    trigger.setAttribute('aria-label', `Buka foto ke-${index + 1}`);
+    trigger.setAttribute('aria-label', `Buka foto photobooth ke-${index + 1}`);
 
     const frame = document.createElement('div');
     frame.className = 'memory-frame';
 
     const img = document.createElement('img');
-    img.src = item.image;
     img.alt = item.alt;
     img.loading = 'lazy';
     img.decoding = 'async';
-
-    img.addEventListener('error', () => {
-      if (item.placeholder && img.dataset.fallbackApplied !== 'true') {
-        img.dataset.fallbackApplied = 'true';
-        img.src = item.placeholder;
-        resolvedSources[index] = item.placeholder;
-      }
-    });
+    loadMemoryImage(img, item);
 
     frame.appendChild(img);
     trigger.appendChild(frame);

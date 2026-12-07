@@ -473,10 +473,17 @@ a {
 }
 
 .welcome-description {
-  margin: 0 auto var(--space-8);
+  margin: 0 auto var(--space-3);
   font-size: 0.98rem;
   color: var(--earth-brown-text);
   max-width: 50ch;
+}
+
+.welcome-credit {
+  margin: 0 auto var(--space-8);
+  color: var(--accent-rose-text);
+  font-size: 0.9rem;
+  font-weight: 600;
 }
 
 .countdown-grid {
@@ -869,17 +876,6 @@ a {
   opacity: 0.58;
 }
 
-/* Preview teaser card styling in Galeri Kenangan sebelum tanggal 9 */
-.preview-memory-locked {
-  grid-column: span 6;
-  background-color: var(--bg-natural);
-  border: 1px dashed var(--border-rose);
-  border-radius: var(--radius-sm);
-  padding: var(--space-8) var(--space-6);
-  text-align: center;
-  color: var(--earth-brown-text);
-}
-
 /* ==========================================================================
    BAGIAN C: SURAT PERSONAL (Stationery Paper & Envelope)
    ========================================================================== */
@@ -1037,7 +1033,7 @@ a {
 }
 
 /* ==========================================================================
-   BAGIAN D: GALERI KENANGAN (Editorial Asymmetric Rhythm)
+   BAGIAN D: PHOTOBOOTH KITA (Editorial Asymmetric Rhythm)
    ========================================================================== */
 
 .section-gallery {

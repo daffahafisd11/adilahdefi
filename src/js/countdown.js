@@ -15,6 +15,7 @@ export function initCountdown({ onImmediateUnlock, onCountdownReachedZero }) {
   const eyebrowEl = document.getElementById('preunlock-eyebrow');
   const headlineEl = document.getElementById('preunlock-headline');
   const descriptionEl = document.getElementById('preunlock-description');
+  const senderCreditEl = document.getElementById('preunlock-sender-credit');
   const dateLabelEl = document.getElementById('target-date-label');
   const lockedHintEl = document.getElementById('preunlock-locked-hint');
   const enterPreviewBtn = document.getElementById('enter-preview-btn');
@@ -23,6 +24,9 @@ export function initCountdown({ onImmediateUnlock, onCountdownReachedZero }) {
   if (eyebrowEl) eyebrowEl.textContent = birthdayConfig.preUnlock.eyebrow;
   if (headlineEl) headlineEl.textContent = birthdayConfig.preUnlock.headline;
   if (descriptionEl) descriptionEl.textContent = birthdayConfig.preUnlock.description;
+  if (senderCreditEl) {
+    senderCreditEl.textContent = `Dibuat oleh ${birthdayConfig.senderName}`;
+  }
   if (dateLabelEl) dateLabelEl.textContent = birthdayConfig.birthdayDateLabel;
   if (lockedHintEl) lockedHintEl.textContent = birthdayConfig.preUnlock.lockedHint;
   if (enterPreviewBtn) enterPreviewBtn.textContent = birthdayConfig.preUnlock.enterPreviewLabel;

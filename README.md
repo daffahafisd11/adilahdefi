@@ -4,7 +4,7 @@ Website kejutan ulang tahun bertema taman bunga yang hangat, lembut, dan persona
 
 ## 1. Deskripsi Website
 
-**My Little Garden** adalah website statis romantis yang dirancang sebagai perjalanan kecil di dalam taman bunga. Sebelum tanggal ulang tahun (**9 Desember 2026 pukul 00.00 WIB**), pengunjung melihat halaman penyambutan dan hitung mundur yang tenang, serta tetap dapat masuk ke mode **Taman Penantian** yang lebih sederhana (di mana surat utama, foto kenangan, bunga interaktif penuh, dan lagu kejutan masih tersegel). Tepat saat waktu menyentuh nol, taman perlahan bermekaran dan membuka seluruh isi kejutan secara otomatis tanpa perlu memuat ulang halaman.
+**My Little Garden** adalah website statis romantis yang dirancang sebagai perjalanan kecil di dalam taman bunga. Sebelum tanggal ulang tahun (**9 Desember 2026 pukul 00.00 WIB**), pengunjung melihat halaman penyambutan dan hitung mundur yang tenang, serta tetap dapat masuk ke mode **Taman Penantian** yang lebih sederhana. Foto di Photobooth Kita tetap bisa dilihat, sementara surat utama, bunga interaktif penuh, dan lagu kejutan masih tersegel. Tepat saat waktu menyentuh nol, taman perlahan bermekaran dan membuka seluruh isi kejutan secara otomatis tanpa perlu memuat ulang halaman.
 
 ## 2. Teknologi yang Digunakan
 
@@ -75,14 +75,14 @@ Pada `src/data/content.js`, sesuaikan:
 
 ### 8. Cara Mengganti Foto
 
-1. Siapkan foto kenangan pribadimu (disarankan format `.webp` atau `.jpg` dengan ukuran yang sudah dioptimalkan).
+1. Siapkan 25 foto dan optimalkan ukurannya. Format `.jpg`, `.jpeg`, `.png`, dan `.webp` didukung.
 2. Letakkan foto ke dalam folder:
    `public/assets/images/memories/`
-3. Gunakan nama `foto-1.webp` sampai `foto-15.webp`. Album menampilkan 15 slot dan tiap foto bisa dibuka dalam tampilan besar.
-4. Slot yang belum memiliki foto akan menampilkan ilustrasi placeholder.
-5. Setiap kunjungan kejutan menampilkan satu foto pilihan secara acak. Pilihan ini tidak menyimpan data pengunjung.
+3. Beri nama file `foto-1` sampai `foto-25`, lalu tambahkan ekstensi sesuai format, misalnya `foto-1.jpg`, `foto-2.png`, dan `foto-3.jpg`.
+4. Photobooth menampilkan 25 foto dan setiap foto bisa dibuka dalam tampilan besar. Slot yang belum memiliki file akan menampilkan ilustrasi placeholder.
+5. Halaman pembukaan juga menampilkan satu foto pilihan secara acak. Pilihan ini tidak menyimpan data pengunjung.
 
-### 9. Album Foto
+### 9. Photobooth
 
 Foto ditampilkan tanpa caption atau deskripsi. Teks alternatif singkat tetap tersedia agar foto bisa dikenali oleh teknologi bantu.
 

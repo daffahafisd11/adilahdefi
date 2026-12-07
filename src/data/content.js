@@ -26,10 +26,10 @@ const memoryPlaceholders = [
   "/assets/images/placeholders/kenangan-4.svg"
 ];
 
-const memories = Array.from({ length: 15 }, (_, index) => ({
-  image: `/assets/images/memories/foto-${index + 1}.webp`,
+const memories = Array.from({ length: 25 }, (_, index) => ({
+  image: `/assets/images/memories/foto-${index + 1}`,
   placeholder: memoryPlaceholders[index % memoryPlaceholders.length],
-  alt: `Foto kenangan ${index + 1}`,
+  alt: `Foto photobooth ${index + 1}`,
   aspect: ["portrait", "landscape", "square"][index % 3]
 }));
 
@@ -39,27 +39,27 @@ export const birthdayConfig = {
 
   // Ganti dengan nama panggilan orang spesial dan namamu
   recipientName: "Adilah Defi Tilam Sari",
-  senderName: "Nama Pengirim",
+  senderName: "Daffa Hafisd Prabowo",
 
   // Waktu target pembukaan kejutan penuh: 9 Desember 2026 pukul 00.00 WIB (UTC+7)
   birthdayDate: "2026-12-09T00:00:00+07:00",
   birthdayDateLabel: "9 Desember 2026, pukul 00.00 WIB",
 
-  // Gambar pada Hero Section (bisa diganti ke foto/ilustrasi pribadimu di public/assets/images/)
-  heroImage: "/assets/images/decorations/hero-taman.svg",
-  heroImageAlt: "Ilustrasi gerbang taman bunga yang sedang bermekaran hangat",
+  // Foto pilihan pada Hero Section
+  heroImage: "/assets/images/memories/foto-7.jpeg",
+  heroImageAlt: "Foto pilihan dari Photobooth Kita",
 
   // Bagian A: Halaman Penyambutan (ditampilkan sebelum waktu ulang tahun)
   preUnlock: {
-    eyebrow: "Menuju Hari Istimewa Adilah",
+    eyebrow: "Menuju Hari Istimewa Defi",
     headline: "Sebuah taman kecil sedang dirawat untukmu",
     description:
       "Belum semua bunga mekar hari ini. Kamu tetap bisa berkunjung sebentar ke taman penantian, namun isi kejutan terbaiknya baru akan terbuka penuh saat waktunya tiba.",
     lockedHint:
       "Surat utama, galeri foto kenangan, bunga interaktif, dan lagu kejutan akan mekar penuh tepat pada 9 Desember 2026 pukul 00.00 WIB.",
     enterPreviewLabel: "Kunjungi Taman Penantian",
-    heroImage: "/assets/images/decorations/hero-penantian.svg",
-    heroImageAlt: "Ilustrasi kuncup bunga di taman penantian sebelum hari ulang tahun"
+    heroImage: "/assets/images/memories/foto-7.jpeg",
+    heroImageAlt: "Foto pilihan dari Photobooth Kita"
   },
 
   // Mode Taman Penantian (konten sederhana saat dibuka sebelum 9 Desember 2026)
@@ -70,13 +70,10 @@ export const birthdayConfig = {
     title: "Taman Masih Menunggu",
     recipientLine: "Untukmu yang sedang menanti hari istimewa",
     description:
-      "Halaman ini hanyalah taman penantian yang tenang. Surat panjang, foto-foto kenangan, lagu spesial, dan bunga yang bermekaran masih disimpan untuk tanggal 9 Desember nanti.",
+      "Halaman ini adalah taman penantian yang tenang. Foto-foto kenangan sudah bisa dilihat lebih awal, sementara surat dan kejutan lainnya menunggu tanggal 9 Desember.",
     ctaLabel: "Lihat Kuncup di Taman",
     letterTeaser:
-      "Surat utama masih tersegel rapi di dalam amplop. Kembalilah tepat pada 9 Desember 2026 pukul 00.00 WIB untuk membuka setiap lembarnya.",
-    galleryTeaserTitle: "Album Kenangan Masih Disimpan",
-    galleryTeaserSubtitle:
-      "Foto-foto dan cerita di balik setiap momen baru akan muncul saat hari ulang tahunmu tiba.",
+      "Surat utamanya masih tersegel rapi di dalam amplop. Kembalilah tepat pada 9 Desember 2026 pukul 00.00 WIB, dan bukalah setiap lembarnya satu per satu.",
     gardenTeaserTitle: "Kuncup Bunga Belum Mekar",
     gardenTeaserSubtitle:
       "Kelopak bunga di taman ini masih menutup. Saat hitungan mundur berakhir, kamu bisa menyentuh setiap bunga untuk membaca pesannya.",
@@ -110,18 +107,19 @@ export const birthdayConfig = {
   },
   // Tulis isi surat personalmu di dalam array paragraf di bawah ini agar mudah dibaca.
   letterParagraphs: [
-    "Selamat ulang tahun. Hari ini aku ingin mengajakmu berhenti sejenak dari riuhnya hari-hari yang biasa kita jalani, lalu duduk sebentar di taman kecil yang kubuat khusus untukmu.",
-    "Tidak ada hal yang terlalu megah di sini, hanya tempat sederhana untuk menyimpan rasa terima kasihku. Terima kasih karena sudah menjadi sosok yang sabar, hangat, dan selalu membawa ketenangan setiap kali kita berbagi cerita.",
-    "Di usiamu yang baru ini, aku berharap hal-hal baik selalu menemukan jalan menuju hidupmu. Semoga langkahmu dimudahkan, hatimu dijaga dari lelah yang berlebihan, dan senyummu tetap menjadi hal paling menenangkan untuk dilihat.",
-    "Jika suatu hari kamu merasa hari sedang berjalan terlalu cepat, ingatlah bahwa ada seseorang yang selalu mendoakanmu diam-diam dan bersyukur bisa mengenalmu sejauh ini."
+    "Selamat ulang tahun. Hari ini, izinkan aku mengajakmu berhenti sejenak dari riuhnya hari-hari yang biasa kita lalui, lalu duduk bersama di taman kecil yang kubuat khusus untukmu.",
+    "Tidak ada yang terlalu megah di sini — hanya sebuah tempat sederhana untuk menyimpan rasa syukur dan terima kasihku. Terima kasih karena telah menjadi sosok yang sabar, hangat, dan selalu membawa ketenangan setiap kali kita berbagi cerita.",
+    "Di usiamu yang baru ini, aku berharap segala hal baik selalu menemukan jalan menuju hidupmu. Semoga langkahmu dimudahkan, hatimu dijaga dari lelah yang berlebihan, dan senyummu tetap menjadi hal paling menenangkan untuk kulihat.",
+    "Jika suatu hari kamu merasa hari berjalan terlalu cepat, ingatlah bahwa ada seseorang yang selalu mendoakanmu dalam diam, dan bersyukur bisa mengenalmu sejauh ini.",
+    "Dari Daffa Hafisd P — semoga kamu selalu sehat, bahagia, dan dikelilingi hal-hal baik. Selamat ulang tahun, ya."
   ],
 
-  // Bagian D: Galeri Kenangan
-  // Tambahkan foto-1.webp sampai foto-15.webp di folder memories.
+  // Bagian D: Photobooth Kita
+  // Tambahkan foto-1 sampai foto-25 dengan ekstensi .jpg, .jpeg, .png, atau .webp.
   // Slot tanpa foto akan menampilkan placeholder artistik.
   galleryMeta: {
-    sectionTitle: "Kenangan yang Ingin Selalu Kusimpan",
-    sectionSubtitle: "Beberapa potongan waktu yang tidak pernah ingin kubiarkan pudar begitu saja."
+    sectionTitle: "Album Kita",
+    sectionSubtitle: "Pilih salah satu foto kita untuk melihatnya lebih besar."
   },
   memories,
 
