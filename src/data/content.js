@@ -84,8 +84,7 @@ export const birthdayConfig = {
     specialTeaserSubnote:
       "Taman penuh akan terbuka otomatis saat hitungan mundur mencapai nol.",
     closingTeaserMessage:
-      "Terima kasih sudah mampir sebentar. Sampai jumpa saat seluruh taman ini mekar sepenuhnya.",
-    musicLockedText: "Lagu kejutan baru akan diputar mulai 9 Desember 2026"
+      "Terima kasih sudah mampir sebentar. Sampai jumpa saat seluruh taman ini mekar sepenuhnya."
   },
 
   // Bagian B: Pembukaan Kejutan Penuh (muncul saat countdown nol atau setelah tanggal ulang tahun)

@@ -3,9 +3,8 @@ import { getMusicPlayIcon, getMusicVolumeIcon } from './illustrations.js';
 
 /**
  * Pemutar musik taman yang terintegrasi, tidak autoplay, persisten selama navigasi.
- * Pada mode pratinjau sebelum tanggal 9 Desember, pemutar berada dalam keadaan terkunci.
  */
-export function initMusicPlayer({ locked = false } = {}) {
+export function initMusicPlayer() {
   const dock = document.getElementById('music-dock');
   const playBtn = document.getElementById('music-play-btn');
   const playIcon = document.getElementById('music-play-icon');
@@ -40,19 +39,6 @@ export function initMusicPlayer({ locked = false } = {}) {
 
   syncPlayUI(false);
   syncMuteUI(false);
-
-  if (locked) {
-    if (titleEl) titleEl.textContent = 'Musik Kejutan (Terkunci)';
-    if (artistEl) artistEl.textContent = birthdayConfig.previewMode.musicLockedText;
-    if (durationEl) durationEl.textContent = '--:--';
-    if (currentTimeEl) currentTimeEl.textContent = '--:--';
-    playBtn.disabled = true;
-    if (seekEl) seekEl.disabled = true;
-    if (muteBtn) muteBtn.disabled = true;
-    if (volumeEl) volumeEl.disabled = true;
-    if (statusBanner) statusBanner.hidden = true;
-    return;
-  }
 
   playBtn.disabled = false;
   if (seekEl) seekEl.disabled = false;

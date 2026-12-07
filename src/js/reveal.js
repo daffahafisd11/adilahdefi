@@ -403,7 +403,7 @@ export function createRevealController({ garden, initGallery, initMusicPlayer })
     } else {
       garden.boostPetals();
     }
-    initMusicPlayer({ locked: previewOnly });
+    initMusicPlayer();
     bindOnceInteractions();
     observeRevealTargets();
 
